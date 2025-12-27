@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Schedule</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>➕ Add New Schedule</h1>
+            <p>Fill in the details to add a new class schedule</p>
+        </div>
+        <div class="nav">
+            <a href="/">🏠 Home</a>
+            <a href="/view">📋 View Schedules</a>
+        </div>
+        <div class="content">
+            <form method="POST">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="course">Course Name *</label>
+                        <input type="text" id="course" name="course" placeholder="e.g., Data Structures" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="section">Section *</label>
+                        <input type="text" id="section" name="section" placeholder="e.g., A" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="instructor">Instructor Name *</label>
+                        <input type="text" id="instructor" name="instructor" placeholder="e.g., Dr. Smith" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="room">Room Number *</label>
+                        <input type="text" id="room" name="room" placeholder="e.g., Room 301" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="timeslot">Timeslot *</label>
+                        <select id="timeslot" name="timeslot" required>
+                            <option value="">-- Select Timeslot --</option>
+                            <option value="ST1">ST1 (Sunday-Tuesday Slot 1)</option>
+                            <option value="ST2">ST2 (Sunday-Tuesday Slot 2)</option>
+                            <option value="MW1">MW1 (Monday-Wednesday Slot 1)</option>
+                            <option value="MW2">MW2 (Monday-Wednesday Slot 2)</option>
+                            <option value="RA3">RA3 (Thursday-Saturday Slot 3)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="course_type">Course Type *</label>
+                        <select id="course_type" name="course_type" required>
+                            <option value="THEORY">Theory Course</option>
+                            <option value="LAB">Lab Course</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="room_type">Room Type *</label>
+                    <select id="room_type" name="room_type" required>
+                        <option value="THEORY">Theory Room</option>
+                        <option value="LAB">Lab Room</option>
+                    </select>
+                </div>
+
+                <div style="margin-top: 30px;">
+                    <button type="submit">✓ Submit Schedule</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
